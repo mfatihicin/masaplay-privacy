@@ -34,7 +34,7 @@
 <li>Online masalarda <strong>sohbet</strong> vardır: hazır mesajlar, emojiler ve — açıksa — serbest metin. Mesajlar yalnızca o masadakilere görünür ve <strong>30 gün sonra silinir</strong>. Sohbeti Ayarlar'dan kapatabilirsin.</li>
 <li>Online özellikler için yaşını öğreniriz (cihazın/mağazanın yaş bilgisi ya da doğum yılı) ama <strong>yalnızca yaş grubunu</strong> saklarız.</li>
 <li>Reklamlar <strong>kişiselleştirilmemiş</strong> olarak istenir; iOS'ta takip izni (ATT) istemeyiz.</li>
-<li>Konum, rehber, mikrofon veya kameraya erişmeyiz; üçüncü taraf analiz aracı kullanmayız.</li>
+<li>Konum, rehber, mikrofon veya kameraya erişmeyiz; kendimiz üçüncü taraf analiz aracı eklemeyiz (reklam ağlarının kendi ölçüm bileşenleri için 4. ve 5. bölümlere bak).</li>
 <li>Hesabını istediğin an <strong>Ayarlar → Hesabımı sil</strong> ile kalıcı olarak silebilirsin.</li>
 </ul></div>
 
@@ -67,7 +67,7 @@
 <tr><td><strong>Kullanım istatistikleri:</strong> hangi oyunu açtığın ve ne kadar açık kaldığı, uygulamayı açma ve kapatma zamanı, bitirdiğin bölüm ve yıldız sayısı (hesabına bağlı)</td><td>Hangi oyunların sevildiğini görüp oyunları geliştirmek için. Reklam veya profilleme için kullanılmaz, kimseyle paylaşılmaz. Ayrıntılı kayıtlar 90 gün tutulur; sonra yalnız kişisiz günlük toplamlar kalır. Ayarlar → Gizlilik ve KVKK → “Kullanım istatistikleri” ile kapatabilirsin; 13 yaş altı oyunculardan hiç toplanmaz.</td></tr>
 <tr><td><strong>Teknik kayıtlar:</strong> IP adresi, istek zamanı, hata kodları, hız sınırı sayaçları</td><td>Sunucu güvenliği, kötüye kullanımın önlenmesi ve hata ayıklama için. Kısa süre tutulur.</td></tr>
 </tbody></table></div>
-<p><strong>Toplamadıklarımız:</strong> konum, rehber, mikrofon ve kamera, sağlık verisi, tarama geçmişi. Fotoğraf kütüphanene yalnızca puan kartını oraya kaydetmeyi seçersen yazarız; fotoğraflarını okumayız. Uygulamada üçüncü taraf analiz veya çökme raporlama aracı (Firebase Analytics, Crashlytics, Sentry gibi) yoktur.</p>
+<p><strong>Toplamadıklarımız:</strong> konum, rehber, mikrofon ve kamera, sağlık verisi, tarama geçmişi. Fotoğraf kütüphanene yalnızca puan kartını oraya kaydetmeyi seçersen yazarız; fotoğraflarını okumayız. Uygulamaya kendimiz üçüncü taraf analiz veya çökme raporlama aracı (Firebase Analytics, Crashlytics, Sentry gibi) eklemeyiz. Ancak ücretsiz sürümdeki reklam ağlarının yazılım kitleri kendi ölçüm ve çökme bileşenlerini içerir: örneğin Yandex Mobile Ads, Yandex'in AppMetrica bileşenlerini kullanır. Bu bileşenler cihaz bilgisi, reklam olayları ve çökme verilerini ilgili reklam şirketine, kendi gizlilik politikasına göre ve yurt dışına gönderebilir (aşağıdaki reklam tablosu ve yurt dışına aktarım bölümü). Biz bu araçlara kendi olay verimizi göndermeyiz; kullanım istatistiklerimiz yalnızca kendi sunucumuzda tutulur.</p>
 <p><strong>Yalnızca cihazında kalanlar:</strong> internetsiz oyun kayıtları, tek kişilik bulmacaların tahta durumu ve ilerlemesi (yukarıdaki kullanım istatistikleri ve ödül kayıtları hariç), dil, tema, ses ve sohbet tercihleri, favoriler ve bot seviyeleri. Uygulama, test cihazlarında gerçek reklam istememek için cihaz kimliğini yalnızca cihazda bir listeyle karşılaştırır; bu kimlik sunucuya gönderilmez.</p>
 <p><strong>Özel nitelikli veri:</strong> MasaPlay sağlık, din, siyasi görüş gibi özel nitelikli veri istemez. Lütfen sohbette bu tür bilgileri, telefon numaranı, adresini veya sosyal medya hesabını paylaşma.</p>
 
@@ -182,7 +182,7 @@
 <li>Online tables have <strong>chat</strong>: quick phrases, emoji and — when enabled — free text. Messages are visible only to that table and are <strong>deleted after 30 days</strong>. You can turn chat off in Settings.</li>
 <li>For online features we learn your age (your device's/store's age signal or your year of birth) but store <strong>only your age group</strong>.</li>
 <li>Ads are requested <strong>non-personalized</strong>; we never show the iOS tracking (ATT) prompt.</li>
-<li>No access to your location, contacts, microphone or camera; no third-party analytics.</li>
+<li>No access to your location, contacts, microphone or camera; we add no third-party analytics ourselves (for the ad networks' own measurement components see sections 4 and 5).</li>
 <li>You can permanently delete your account any time via <strong>Settings → Delete my account</strong>.</li>
 </ul></div>
 
@@ -215,7 +215,7 @@
 <tr><td><strong>Usage statistics:</strong> which game you open and how long it stays open, when you open and close the app, the levels you finish and their stars (linked to your account)</td><td>To see which games people enjoy and improve them. Never used for ads or profiling and never shared. Detailed records are kept for 90 days; after that only anonymous daily totals remain. You can turn this off under Settings → Privacy &amp; Data → “Usage statistics”; nothing is collected from players under 13.</td></tr>
 <tr><td><strong>Technical logs:</strong> IP address, request time, error codes, rate-limit counters</td><td>For server security, abuse prevention and debugging. Kept briefly.</td></tr>
 </tbody></table></div>
-<p><strong>What we don't collect:</strong> location, contacts, microphone and camera, health data, browsing history. We write to your photo library only if you choose to save a score card there; we never read your photos. The app contains no third-party analytics or crash-reporting SDK (such as Firebase Analytics, Crashlytics or Sentry).</p>
+<p><strong>What we don't collect:</strong> location, contacts, microphone and camera, health data, browsing history. We write to your photo library only if you choose to save a score card there; we never read your photos. We do not add any third-party analytics or crash-reporting SDK (such as Firebase Analytics, Crashlytics or Sentry) to the app ourselves. However, the SDKs of the ad networks in the free version include their own measurement and crash components: for example, Yandex Mobile Ads uses Yandex's AppMetrica components. These may send device information, ad events and crash data to the ad company concerned, under its own privacy policy and possibly abroad (see the ad table and the transfers-abroad section below). We send none of our own event data to these tools; our usage statistics are kept only on our own server.</p>
 <p><strong>Stored only on your device:</strong> offline game saves, solo puzzle boards and progress (apart from the usage statistics and reward records above), language, theme, sound and chat settings, favourites and bot levels. To avoid requesting real ads on test devices, the app compares the device ID with a list on the device only; this ID is never sent to our server.</p>
 <p><strong>Sensitive data:</strong> MasaPlay does not ask for special categories of data such as health, religion or political opinions. Please don't share such information, your phone number, address or social media accounts in chat.</p>
 
